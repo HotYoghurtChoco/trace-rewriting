@@ -1,3 +1,5 @@
+For the UNSW Honours project, start on the [MaxLoss step-compression branch](https://github.com/HotYoghurtChoco/trace-rewriting/tree/maxloss-step-compression). Its README links to the training data, final results and instructions for continuing the work.
+
 # Trace Rewriting
 
 Source code of our paper:

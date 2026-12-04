@@ -43,7 +43,7 @@ Stages 6A and 6B established student training and tested gradient feedback. The 
 
 The step run has fixed tags for [executed code](https://github.com/HotYoghurtChoco/trace-rewriting/tree/maxloss-step-seed888-run), [training data](https://github.com/HotYoghurtChoco/trace-rewriting/tree/maxloss-step-full-data-v1) and [final results](https://github.com/HotYoghurtChoco/trace-rewriting/tree/maxloss-step-full-results-v1).
 
-For a Katana rerun, `PAIRED_CLEAN` defaults to `$HONOUR_SCRATCH/results/maxloss-sentence-v1/full`. The trainer reads its evaluation data, student configurations, Clean adapters and saved evaluations. Set `MAXLOSS_STEP_DIR` to a fresh output directory. For per-question analysis, each CSV row's `scores_path` identifies the original Katana attempt. Look under that attempt for `evaluated_examples.jsonl`. [Workflow](experiments/maxloss_step/workflow.py) · [Katana submission instructions](experiments/maxloss_step/README.md#katana)
+For a Katana rerun, `PAIRED_CLEAN` defaults to `$HONOUR_SCRATCH/results/maxloss-sentence-v1/full`. The trainer reads its evaluation data, student configurations, Clean adapters and saved evaluations. Set `MAXLOSS_STEP_DIR` to a fresh output directory. [Per-question outputs and step rewrite decisions](experiments/maxloss_step/evidence/full_2026-11-24/records/) cover all four evaluation conditions and all 5,231 step rewrite decisions. [Workflow](experiments/maxloss_step/workflow.py) · [Katana submission instructions](experiments/maxloss_step/README.md#katana)
 
 An open question is how much of the observed drop comes from shortening the trace. A matched student trained on just the initial compact solutions would test that separately from gradient-guided edit selection.
 

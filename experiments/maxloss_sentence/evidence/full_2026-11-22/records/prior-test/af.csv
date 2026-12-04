@@ -1,0 +1,10 @@
+model,seed,train,eval,clean,word,sentence,clean_minus_word_pp,clean_minus_sentence_pp,scores_path,job
+qwen1p7b,888,100,100,0.82,0.8,0.84,1.9999999999999907,-2.0000000000000018,students/qwen1p7b-888/attempt-v1aktneo/iter_0/instructions_and_scores.yaml,9838849[0]
+qwen1p7b,889,100,100,0.83,0.84,0.84,-1.0000000000000009,-1.0000000000000009,students/qwen1p7b-889/attempt-g4wttx48/iter_0/instructions_and_scores.yaml,9838849[1]
+qwen1p7b,890,100,100,0.82,0.82,0.83,0.0,-1.0000000000000009,students/qwen1p7b-890/attempt-q9n8u0j2/iter_0/instructions_and_scores.yaml,9838849[2]
+llama3b,888,100,100,0.2,0.19,0.19,1.0000000000000009,1.0000000000000009,students/llama3b-888/attempt-ayl5zekz/iter_0/instructions_and_scores.yaml,9838849[3]
+llama3b,889,100,100,0.17,0.15,0.18,2.0000000000000018,-0.9999999999999981,students/llama3b-889/attempt-bhqo0p_x/iter_0/instructions_and_scores.yaml,9838849[4]
+llama3b,890,100,100,0.18,0.23,0.2,-5.000000000000002,-2.0000000000000018,students/llama3b-890/attempt-8cumyb0p/iter_0/instructions_and_scores.yaml,9838849[5]
+qwen4b,888,100,100,0.49,0.39,0.19,9.999999999999998,30.0,students/qwen4b-888/attempt-8yjzv5kb/iter_0/instructions_and_scores.yaml,9838849[6]
+qwen4b,889,100,100,0.42,0.34,0.12,7.9999999999999964,30.0,students/qwen4b-889/attempt-7_1fjzn6/iter_0/instructions_and_scores.yaml,9838849[7]
+qwen4b,890,100,100,0.44,0.52,0.16,-8.000000000000002,28.000000000000004,students/qwen4b-890/attempt-fceuy6wk/iter_0/instructions_and_scores.yaml,9838849[8]

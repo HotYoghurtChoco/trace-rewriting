@@ -53,3 +53,5 @@ bash experiments/maxloss_sentence/submit.sh full
 With the same commit and edit budget, the full run reuses the first 100 rewritten rows and processes the remaining 5,131. A change to either setting reruns the first shard. The full student jobs train on all 5,231 rows. For a local Hugging Face save_to_disk copy of the Platinum test split, export PLATINUM_PATH before submission. Otherwise the run uses the local dataset cache in offline mode.
 
 Rewriting saves each completed row. After a timeout or failed job, resubmit the same cohort and settings to resume. Completed shards and completed model–seed comparisons are reused.
+
+[Full Word and Sentence rewrite records](evidence/full_2026-11-22/records/README.md)
